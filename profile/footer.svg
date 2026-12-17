@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img">
-<title>Valeu pela visita</title>
+<title>Que a Força Esteja com Você</title>
 <defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#047857"/><stop offset="1" stop-color="#a3e635"/></linearGradient></defs>
 <path fill="url(#w)" fill-opacity=".18" d="M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V150 H0Z"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V150 H0Z;M0 80 C200 110 400 30 600 80 S1000 110 1200 60 V150 H0Z;M0 70 C200 30 400 110 600 70 S1000 30 1200 70 V150 H0Z"/></path>
 <path fill="url(#w)" fill-opacity=".35" d="M0 100 C250 80 450 130 650 100 S1000 80 1200 105 V150 H0Z"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 100 C250 80 450 130 650 100 S1000 80 1200 105 V150 H0Z;M0 105 C250 125 450 85 650 108 S1000 125 1200 95 V150 H0Z;M0 100 C250 80 450 130 650 100 S1000 80 1200 105 V150 H0Z"/></path>
-<text x="600" y="34" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14"><tspan fill="#4ade80">✓</tspan><tspan fill="#5f8a6d">  scan concluído · 0 vulnerabilidades · </tspan><tspan fill="#d8f5e1">valeu pela visita</tspan><tspan fill="#00ff9c"> ▌</tspan></text>
+<text x="600" y="34" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14"><tspan fill="#4ade80">✓</tspan><tspan fill="#5f8a6d">  scan concluído · 0 vulnerabilidades · 3 monsters consumidos · </tspan><tspan fill="#d8f5e1">Que a Força Esteja com Você</tspan><tspan fill="#00ff9c"> ▌</tspan></text>
 </svg>

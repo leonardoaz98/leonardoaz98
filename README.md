@@ -82,7 +82,7 @@
 
 <div align="center">
 
-<p><em>Aberto a vagas de Analista de Dados Jr e a freelas de dados.</em></p>
+<p><em>Aberto a vagas de Analista de Dados e a freelas de dados.</em></p>
 
 <a href="https://www.linkedin.com/in/leonardo-az/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
 &nbsp;&nbsp;
@@ -96,7 +96,7 @@
 
 <br/><br/>
 
-<img src="profile/footer.svg" width="100%" alt="Valeu pela visita" />
+<img src="profile/footer.svg" width="100%" alt="Que a Força Esteja com Você" />
 
 <sub>Layout inspirado no perfil de <a href="https://github.com/dutrapedro06">dutrapedro06</a>.</sub>
 

@@ -82,7 +82,7 @@ IDEIAS = [  # (nome, descrição, tags) — o quadro largo "ideias no forno"
     ("Dashboard no Databricks", "O mesmo dado da Fase 2 numa terceira ferramenta, para comparar com Streamlit e Power BI.", ["Databricks", "SQL"]),
 ]
 
-CONTATO = "Aberto a vagas de Analista de Dados Jr e a freelas de dados."
+CONTATO = "Aberto a vagas de Analista de Dados e a freelas de dados."
 # ================================================================ fim do conteúdo
 
 
@@ -288,8 +288,8 @@ def rodape():
     body = f"""<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="{ACCENT2}"/><stop offset="1" stop-color="{LIME}"/></linearGradient></defs>
 <path fill="url(#w)" fill-opacity=".18" d="{w1[0]}"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="{w1[0]};{w1[1]};{w1[0]}"/></path>
 <path fill="url(#w)" fill-opacity=".35" d="{w2[0]}"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="{w2[0]};{w2[1]};{w2[0]}"/></path>
-<text x="600" y="34" text-anchor="middle" font-family="{MONO}" font-size="14"><tspan fill="{GREEN}">✓</tspan><tspan fill="{MUTED}">  scan concluído · 0 vulnerabilidades · </tspan><tspan fill="{TEXT}">valeu pela visita</tspan><tspan fill="{ACCENT}"> ▌</tspan></text>"""
-    save("footer.svg", svg(W, H, body, "Valeu pela visita"))
+<text x="600" y="34" text-anchor="middle" font-family="{MONO}" font-size="14"><tspan fill="{GREEN}">✓</tspan><tspan fill="{MUTED}">  scan concluído · 0 vulnerabilidades · 3 monsters consumidos · </tspan><tspan fill="{TEXT}">Que a Força Esteja com Você</tspan><tspan fill="{ACCENT}"> ▌</tspan></text>"""
+    save("footer.svg", svg(W, H, body, "Que a Força Esteja com Você"))
 
 
 def ideias():
