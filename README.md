@@ -5,8 +5,8 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/leonardo-az/"><img src="https://img.shields.io/badge/LINKEDIN-08110b?style=for-the-badge&logo=linkedin&logoColor=00ff9c" alt="LinkedIn" /></a>
-<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo.pdf"><img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-00ff9c?style=for-the-badge&logo=readdotcv&logoColor=030805" alt="Baixar currículo em PDF" /></a>
-<a href="https://github.com/leonardoaz98/tech-challenge-fase4"><img src="https://img.shields.io/badge/RAG%20·%20OLIST-08110b?style=for-the-badge&logo=github&logoColor=a3e635" alt="Projeto RAG Olist" /></a>
+<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo-pt.pdf"><img src="https://img.shields.io/badge/CURRÍCULO%20·%20PT-a3e635?style=for-the-badge&logo=readdotcv&logoColor=030805" alt="Baixar currículo em português (PDF)" /></a>
+<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo.pdf"><img src="https://img.shields.io/badge/RESUME%20·%20EN-00ff9c?style=for-the-badge&logo=readdotcv&logoColor=030805" alt="Baixar currículo em inglês (PDF)" /></a>
 
 </div>
 
@@ -84,9 +84,15 @@
 
 <p><em>Aberto a vagas de Analista de Dados Jr e a freelas de dados.</em></p>
 
-<a href="https://www.linkedin.com/in/leonardo-az/">LinkedIn</a> ·
-<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo.pdf">Currículo (PDF)</a> ·
+<a href="https://www.linkedin.com/in/leonardo-az/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="mailto:gomes.azevedo98@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="E-mail: gomes.azevedo98@gmail.com" /></a>
+
+<sub>
+<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo-pt.pdf">Currículo (PT)</a> ·
+<a href="https://github.com/leonardoaz98/leonardoaz98/raw/main/curriculo-leonardo-azevedo.pdf">Resume (EN)</a> ·
 <a href="https://github.com/leonardoaz98?tab=repositories">Repositórios</a>
+</sub>
 
 <br/><br/>
 
