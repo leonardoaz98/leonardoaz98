@@ -50,7 +50,7 @@ TRAJETORIA = [  # (ícone: alvo | rede | megafone, rótulo, título, onde, descr
 ]
 
 # bloco SQL logo abaixo da trajetória
-VISAO_FRASE = "Saber o que o cliente faz, entender por quê e prever o próximo passo."
+VISAO_FRASE = "A pergunta certa, com o dado certo, traz a decisão correta."
 
 PROJETOS = [  # (arquivo, repo, rótulo, nome, descrição, stack, cor, status) — em ordem de fase
     ("nps", "TechChallenge1", "FASE 1 · ANÁLISE PREDITIVA", "NPS Preditivo",
@@ -272,11 +272,11 @@ def card(slug, rot, nome, desc, stack, cor, status):
 {panel(W, H)}<rect width="{W}" height="{H}" rx="12" fill="url(#gl)"/>
 <g clip-path="url(#c)"><rect x="-160" width="160" height="3" fill="url(#t)"><animate attributeName="x" values="-160;{W};{W}" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect></g>
 {text(24, 36, rot, 11, cor, MONO, 700, "start", 'letter-spacing="2"')}
-{text(24, 70, nome, 24, TEXT, SANS, 800)}
+{text(24, 70, nome, 22, TEXT, MONO, 800, "start", 'letter-spacing="-.5"')}
 <rect x="{W - 24 - stw}" y="20" width="{stw}" height="22" rx="11" fill="{st}" fill-opacity=".12" stroke="{st}" stroke-opacity=".5"/>
 <circle cx="{W - 24 - stw + 12}" cy="31" r="3.5" fill="{st}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
 {text(W - 24 - stw / 2 + 6, 35, status, 10.5, st, MONO, 700, "middle", 'letter-spacing="1"')}"""]
-    out += [text(24, 102 + i * 22, ln, 14.5, SOFT) for i, ln in enumerate(wrap(desc, 50)[:4])]
+    out += [text(24, 102 + i * 21, ln, 13, SOFT, MONO) for i, ln in enumerate(wrap(desc, 46)[:4])]
     out.append(tags(24, H - 42, stack, cor))
     save(f"project-{slug}.svg", svg(W, H, "\n".join(out), f"{nome}: {desc}"))
 

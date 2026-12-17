@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/header.svg" width="100%" alt="Leonardo Azevedo: Analista de Dados, pós AI Scientist na FIAP" />
+<img src="profile/ascii-header.svg" width="100%" alt="Leonardo Azevedo: Analista de Dados, pós AI Scientist na FIAP" />
 
 <br/>
 
@@ -12,18 +12,18 @@
 
 ## <img src="profile/title-about.svg" width="880" alt="01 / Sobre" />
 
-<p align="center">
-  <img src="profile/about-card.svg" width="880" alt="Vim do tráfego pago e hoje faço pós como AI Scientist na FIAP, juntando marketing, engenharia de dados e machine learning." />
-</p>
+<p align="center"><img src="profile/ascii-sobre.svg" width="880" alt="Sobre e skills" /></p>
 
 ## <img src="profile/title-path.svg" width="880" alt="02 / Trajetória" />
 
 <p align="center">
-  <img src="profile/trajetoria.svg" width="880" alt="Trajetória: tráfego pago, pós AI Scientist e Publicidade" />
-  <img src="profile/visao-sql.svg" width="880" alt="SELECT SUM(ads + analytics + dados) AS visao: Saber o que o cliente faz, entender por quê e prever o próximo passo." />
+  <img src="profile/ascii-trajetoria.svg" width="880" alt="Trajetória: tráfego pago, pós AI Scientist e publicidade" />
+  <img src="profile/ascii-visao.svg" width="880" alt="SELECT SUM(ads + analytics + dados) AS visao: A pergunta certa, com o dado certo, traz a decisão correta." />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="03 / Projetos em destaque" />
+
+<p align="center"><img src="profile/ascii-projetos.svg" width="880" alt="Projetos da pós FIAP, fases 1 a 4" /></p>
 
 <p align="center">
   <a href="https://github.com/leonardoaz98/TechChallenge1"><img src="profile/project-nps.svg" width="49%" alt="Fase 1: NPS Preditivo" /></a>
@@ -36,11 +36,7 @@
 
 ## <img src="profile/title-building.svg" width="880" alt="04 / Em construção" />
 
-<p align="center">
-  <img src="profile/project-mercado.svg" width="49%" alt="Agente de pesquisa de mercado" />
-  <img src="profile/project-powerbi.svg" width="49%" alt="Dashboard em Power BI" />
-  <img src="profile/project-ideias.svg" width="98.5%" alt="Ideias no forno: Investigar (OSINT no Cardputer), Arsenal de agentes e Dashboard no Databricks" />
-</p>
+<p align="center"><img src="profile/ascii-construcao.svg" width="880" alt="Projetos em construção" /></p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="05 / Tecnologias" />
 
@@ -48,41 +44,17 @@
   <img src="https://skillicons.dev/icons?i=py,sklearn,postgres,aws,gcp,supabase,git,github,githubactions,ubuntu,vscode,notion&theme=dark&perline=12" alt="Python, scikit-learn, PostgreSQL, AWS, GCP, Supabase, Git, GitHub, GitHub Actions, Ubuntu, VS Code e Notion" />
 </p>
 
-◆ **LINGUAGENS**<br>
-<kbd>Python</kbd> <kbd>SQL</kbd>
-
-◆ **ANÁLISE E BI**<br>
-<kbd>Pandas</kbd> <kbd>Power BI</kbd> <kbd>Streamlit</kbd> <kbd>Google Planilhas</kbd> <kbd>Apps Script</kbd> <kbd>Estatística</kbd>
-
-◆ **ENGENHARIA DE DADOS**<br>
-<kbd>AWS S3</kbd> <kbd>Athena</kbd> <kbd>Glue</kbd> <kbd>BigQuery</kbd> <kbd>Arquitetura Medalhão</kbd> <kbd>Kimball</kbd> <kbd>ETL</kbd>
-
-◆ **MACHINE LEARNING E IA**<br>
-<kbd>scikit-learn</kbd> <kbd>SHAP</kbd> <kbd>RAG</kbd> <kbd>Jupyter</kbd> <kbd>Claude Code</kbd>
-
-◆ **MÍDIA PAGA**<br>
-<kbd>Google Ads</kbd> <kbd>Meta Ads</kbd> <kbd>Google Tag Manager</kbd> <kbd>Conversions API</kbd>
-
-◆ **FERRAMENTAS**<br>
-<kbd>Git</kbd> <kbd>GitHub Actions</kbd> <kbd>Supabase</kbd> <kbd>Notion</kbd> <kbd>WSL</kbd>
+<p align="center"><img src="profile/ascii-stack.svg" width="880" alt="Tecnologias em árvore" /></p>
 
 ## <img src="profile/title-stats.svg" width="880" alt="06 / Atividade" />
 
-<p align="center">
-  <img src="profile/stats.svg" width="880" alt="Estatísticas do GitHub, incluindo repositórios privados" />
-</p>
-<p align="center">
-  <img src="profile/langs.svg" width="880" alt="Linguagens mais usadas" />
-</p>
-<p align="center">
-  <img src="profile/heatmap.svg" width="880" alt="Contribuições no último ano" />
-</p>
+<p align="center"><img src="profile/ascii-atividade.svg" width="880" alt="Estatísticas do GitHub" /></p>
 
 ## <img src="profile/title-contact.svg" width="880" alt="07 / Contato" />
 
-<div align="center">
+<p align="center"><img src="profile/ascii-contato.svg" width="880" alt="Contato" /></p>
 
-<p><em>Aberto a vagas de Analista de Dados e a freelas de dados.</em></p>
+<div align="center">
 
 <a href="https://www.linkedin.com/in/leonardo-az/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
 &nbsp;&nbsp;
@@ -96,7 +68,7 @@
 
 <br/><br/>
 
-<img src="profile/footer.svg" width="100%" alt="Que a Força Esteja com Você" />
+<img src="profile/ascii-footer.svg" width="880" alt="Que a Força Esteja com Você" />
 
 <sub>Layout inspirado no perfil de <a href="https://github.com/dutrapedro06">dutrapedro06</a>.</sub>
 

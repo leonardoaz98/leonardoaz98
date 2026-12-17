@@ -20,16 +20,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Gerar cards com dados reais
+      - name: Instalar dependências
+        run: pip install pyfiglet
+
+      - name: Gerar a seção 06 com dados reais
         env:
           GH_TOKEN: ${{ secrets.METRICS_TOKEN }}   # token clássico com escopos repo + read:user
           GH_USER: ${{ github.repository_owner }}
-        run: python profile/gen_stats.py
+        run: python profile/gen_ascii.py --stats
 
       - name: Salvar no repositório
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg profile/langs.svg profile/heatmap.svg
+          git add profile/ascii-atividade.svg
           git diff --cached --quiet || git commit -m "Atualiza estatísticas do perfil"
           git push
