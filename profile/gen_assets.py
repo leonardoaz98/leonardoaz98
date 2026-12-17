@@ -27,7 +27,7 @@ CODIGO = [  # (chave, valor) do "leo.py" no banner
     ("estudo", '"Pós AI Scientist · FIAP"'),
     ("origem", '"Tráfego pago · Google e Meta Ads"'),
     ("stack", '["SQL", "Python", "BI", "ML"]'),
-    ("buscando", '"Analista de Dados Jr"'),
+    ("buscando", '"Analista de Dados"'),
 ]
 
 SOBRE = (
